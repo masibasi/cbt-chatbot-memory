@@ -4,6 +4,9 @@ A cross-session memory system for a Cognitive Behavioral Therapy (CBT) chatbot, 
 
 The system enables the chatbot to remember participant information, track concerns, and build personalized context across multiple therapy sessions using LLM-based structured extraction.
 
+<img width="1533" height="884" alt="image" src="https://github.com/user-attachments/assets/4ca10e17-5a3a-4991-9405-3b4e2f363e63" />
+
+
 ## Architecture
 
 ### Data Flow
